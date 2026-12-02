@@ -6,8 +6,6 @@ An end-to-end Exploratory Data Analysis (EDA) project analyzing the **Indian Sta
 
 ## 📊 Executive Summary & Dashboard
 
-![Indian Startup Funding Dashboard](YOUR_PERMANENT_GITHUB_IMAGE_LINK_HERE)
-
 ---
 
 ## 📁 Dataset Overview (`startup_funding.csv`)
